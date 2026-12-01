@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Generative AI for Web Development',
     description: 'Building Web Applications Powered by OpenAI APIs and Next.js',
-    url: baseUrl,
+    url: `${baseUrl}/`,
     siteName: 'Generative AI for Web Development',
     locale: 'en_US',
     type: 'website',

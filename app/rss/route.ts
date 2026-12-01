@@ -5,7 +5,7 @@ export async function GET() {
   <rss version="2.0">
     <channel>
         <title>Generative AI for Web Development</title>
-        <link>${baseUrl}</link>
+        <link>${baseUrl}/</link>
         <description>Book site for Generative AI for Web Development</description>
     </channel>
   </rss>`

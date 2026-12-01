@@ -65,14 +65,10 @@ To enable deployment:
 3. Set **Build and deployment > Source** to **GitHub Actions**.
 4. Push to `main`.
 
-The current default deployment URL is:
+The site is published at [taugr.github.io/generative-ai-web-development-site](https://taugr.github.io/generative-ai-web-development-site/).
 
-```text
-https://genaiforwebdev.com/
-```
-
-If you configure a custom domain, update the site URL in
-`.github/workflows/pages.yml` and `app/sitemap.ts`.
+The Pages workflow sets `NEXT_PUBLIC_SITE_URL`. Next.js uses that URL's path
+as the build's base path. Local development defaults to `/`.
 
 ## Corrections
 
